@@ -1,0 +1,16 @@
+checkpoints/
+experiments/
+backup*/
+
+*.h5
+*.pkl
+
+*.json
+*.log
+results_*/
+
+
+__pycache__/
+*.pyc
+*.pyo
+.env
